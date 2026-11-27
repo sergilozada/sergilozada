@@ -19,9 +19,16 @@ My public projects cover real estate operations, quotation workflows, document g
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | **[Control Villa Hermosa](https://github.com/sergilozada/controlbienesraices-villahermosa)** | Centralizes clients, lots, installment payments, reports, and revenue projections for a real estate project. | React · TypeScript · Firebase · Tailwind CSS |
-| **[Minutas Villa Hermosa](https://github.com/sergilozada/minutas-villahermosa)** | Generates Word documents and payment schedules through a guided workflow, with browser-based document generation. | JavaScript · Python / Pyodide · Firestore · OOXML |
+| **[Control San Bartolomeo](https://github.com/sergilozada/control-san-bartolomeo)** | An independent management application for clients, payments, staff roles, and document workflows. | React · TypeScript · Firebase |
+| **[Control Condominio Rustico Capuli](https://github.com/sergilozada/control-condominio-rustico-capuli)** | Manages clients, installments, receipts, documents, and role-based operational workflows. | React · TypeScript · Firebase |
 | **[Cotizador Villa Hermosa](https://github.com/sergilozada/cotizador-villahermosa)** | Calculates lot quotations, payment options, and printable proposals, with a portable Windows application. | JavaScript · Electron · Python |
 | **[Interactive portfolio](https://github.com/sergilozada/mi-portafolio)** | Presents my work through a 3D keyboard scene, seasonal themes, and Spanish / English navigation. | Next.js · TypeScript · Three.js · React Three Fiber |
+
+## More work
+
+- **[Syntra](https://syntratech.pages.dev)** — public website.
+- **[Control Syntra Demo](https://control-syntra.web.app)** — management dashboard.
+- **Control El Refugio de Carhuaz** — property management application.
 
 ## How I approach a project
 
